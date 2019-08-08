@@ -12,7 +12,7 @@
 <h4>accept &nbsp;&nbsp;接受</h4>
 <h4>access &nbsp;&nbsp;进入</h4>
 <h4>accident &nbsp;&nbsp;意外的事</h4>
-<h4>accommodantion &nbsp;&nbsp;膳宿</h4>
+<h4>accommodation &nbsp;&nbsp;膳宿</h4>
 <h4>accompany &nbsp;&nbsp;陪伴</h4>
 
 ***
