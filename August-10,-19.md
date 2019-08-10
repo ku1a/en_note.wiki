@@ -17,7 +17,7 @@
 
 ***
 <h4>advance &nbsp;&nbsp;向前</h4>
-<h4>advantege &nbsp;&nbsp;优点，好处</h4>
+<h4>advantage &nbsp;&nbsp;优点，好处</h4>
 <h4>adventure &nbsp;&nbsp;冒险</h4>
 <h4>advertisement &nbsp;&nbsp;广告</h4>
 <h4>advise &nbsp;&nbsp;劝告</h4>
