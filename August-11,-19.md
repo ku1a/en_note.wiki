@@ -1,7 +1,7 @@
 * agriculture&emsp;农业<br/>
 * ahead&emsp;向前<br/>
-* aid&emsp;1⃣️帮助2⃣️助手<br/>
-* aim&emsp;1⃣️瞄准2⃣️目的，目标<br/>
+* aid&emsp;①帮助②助手<br/>
+* aim&emsp;①瞄准②目的，目标<br/>
 * air&emsp;天空，空气<br/>
 * aircraft&emsp;飞机，飞行器<br/>
 * airline&emsp;航空公司<br/>
@@ -13,7 +13,7 @@
 * alike&emsp;同样的，相似的<br/>
 * alive&emsp;活着的<br/>
 * allowance&emsp;津贴<br/>
-* along&emsp;1⃣️沿着2⃣️向前<br/>
+* along&emsp;①沿着②向前<br/>
 
 ***
 * alphabet&emsp;字母表 [ˈælfəbet]<br/>
@@ -27,7 +27,7 @@
 ***
 * amend&emsp;修正，修订<br/>
 * among&emsp;在...之中<br/>
-* amount&emsp;1⃣️数量2⃣️合计<br/>
+* amount&emsp;①数量②合计<br/>
 * amuse&emsp;逗乐<br/>
 * analyze&emsp;分解，分析<br/>
 * ancestor&emsp;祖先 [ˈænsestər] <br/>
